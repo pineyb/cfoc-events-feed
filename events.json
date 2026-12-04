@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-26",
+  "generated": "2026-12-03",
   "notes": "Researched list of offsite / industrialized construction events. Dates checked against organizer pages where available; items marked unconfirmed come from secondary listings and are imported as Pending.",
   "events": [
     {
@@ -306,7 +306,7 @@
       "online": false,
       "description": "The manufactured housing industry's long-running January trade show, with model homes on display and an education program. Industry attendees only.",
       "source_url": "https://cantonfair.net/event/11253-louisville-manufactured-housing-show",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-03",
       "status": "unconfirmed"
     },
     {
@@ -465,6 +465,23 @@
       "last_verified": "2026-11-06",
       "status": "confirmed",
       "airtable_id": "recvK33IMViwna38Q"
+    },
+    {
+      "id": "modern-methods-of-construction-brisbane-2027",
+      "title": "6th Annual Modern Methods of Construction, Brisbane 2027",
+      "start": "2027-02-24",
+      "end": "2027-02-25",
+      "location": "Brisbane, Australia",
+      "venue": "Hotel Grand Chancellor Brisbane",
+      "organizer": "Trueventus",
+      "url": "https://www.trueventus.com/6th-mmc-brisbane/",
+      "type": "Conference",
+      "region": "Asia-Pacific",
+      "online": false,
+      "description": "A two-day Australian conference on modern methods of construction, covering prefabrication, modular and other offsite approaches to building delivery.",
+      "source_url": "https://prefabnews.com.au/prefab-news-event-partner-modern-methods-of-construction-brisbane-2027-2/",
+      "last_verified": "2026-12-03",
+      "status": "unconfirmed"
     },
     {
       "id": "acce-construction-industry-forum-2027",
@@ -862,7 +879,7 @@
       "online": false,
       "description": "Two-day summit on scaling industrialized construction that brings together owners, manufacturers, designers and contractors. Follows the Industrialized Housing Summit series.",
       "source_url": "",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-03",
       "status": "unconfirmed"
     },
     {
