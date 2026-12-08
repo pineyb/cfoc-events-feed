@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-03",
+  "generated": "2026-12-07",
   "notes": "Researched list of offsite / industrialized construction events. Dates checked against organizer pages where available; items marked unconfirmed come from secondary listings and are imported as Pending.",
   "events": [
     {
@@ -431,6 +431,24 @@
       "airtable_id": "rec4t2ISkL4MQQlZp"
     },
     {
+      "id": "builtworlds-ai-ml-conference-2027",
+      "title": "BuiltWorlds AI/ML Conference 2027",
+      "start": "2027-02-17",
+      "end": "2027-02-18",
+      "location": "Austin, TX",
+      "venue": "AT&T Hotel and Conference Center",
+      "organizer": "BuiltWorlds",
+      "url": "https://builtworlds.com/event/2027-ai-ml-conference/",
+      "type": "Conference",
+      "region": "North America",
+      "online": false,
+      "description": "BuiltWorlds' conference on artificial intelligence and machine learning in design, construction and operations.",
+      "source_url": "https://builtworlds.com/event/2027-ai-ml-conference/",
+      "last_verified": "2026-12-04",
+      "status": "confirmed",
+      "airtable_id": "recEEOMCggC4iwnIV"
+    },
+    {
       "id": "advancing-prefabrication-2027",
       "title": "Advancing Prefabrication 2027",
       "start": "2027-02-23",
@@ -535,6 +553,24 @@
       "source_url": "https://warsawexpo.eu/en/fair-calendar/modular-prefab-expo/",
       "last_verified": "2026-11-23",
       "status": "confirmed"
+    },
+    {
+      "id": "builtworlds-aec-venture-investment-2027",
+      "title": "BuiltWorlds AEC Venture & Investment 2027",
+      "start": "2027-03-09",
+      "end": "2027-03-10",
+      "location": "San Francisco, CA",
+      "venue": "The City Club of San Francisco",
+      "organizer": "BuiltWorlds",
+      "url": "https://builtworlds.com/event/2027-aec-venture-investment/",
+      "type": "Conference",
+      "region": "North America",
+      "online": false,
+      "description": "BuiltWorlds' conference on investment and funding for built-world innovation.",
+      "source_url": "https://builtworlds.com/event/2027-aec-venture-investment/",
+      "last_verified": "2026-12-04",
+      "status": "confirmed",
+      "airtable_id": "recQ6dgsQp6gSIm4k"
     },
     {
       "id": "international-mass-timber-conference-2027",
@@ -798,6 +834,24 @@
       "status": "confirmed"
     },
     {
+      "id": "builtworlds-paris-global-summit-2027",
+      "title": "BuiltWorlds Paris Global Summit 2027",
+      "start": "2027-06-08",
+      "end": "2027-06-10",
+      "location": "Paris, France",
+      "venue": "",
+      "organizer": "BuiltWorlds",
+      "url": "https://builtworlds.com/event/2027-paris-summit/",
+      "type": "Conference",
+      "region": "Europe",
+      "online": false,
+      "description": "BuiltWorlds' European summit on AEC innovation, energy efficiency and sustainability. Members-only for attendees.",
+      "source_url": "https://builtworlds.com/event/2027-paris-summit/",
+      "last_verified": "2026-12-04",
+      "status": "confirmed",
+      "airtable_id": "recB8xw09WM7ThtlH"
+    },
+    {
       "id": "expo-construcao-offsite-2027",
       "title": "Expo Construção Offsite 2027",
       "start": "2027-06-15",
@@ -847,6 +901,24 @@
       "source_url": "https://www.manufacturedhousing.org/events/list",
       "last_verified": "2026-11-26",
       "status": "confirmed"
+    },
+    {
+      "id": "builtworlds-construction-tech-conference-2027",
+      "title": "BuiltWorlds Construction Tech Conference 2027",
+      "start": "2027-07-14",
+      "end": "2027-07-15",
+      "location": "Chicago, IL",
+      "venue": "",
+      "organizer": "BuiltWorlds",
+      "url": "https://builtworlds.com/event/2027-construction-tech-conference/",
+      "type": "Conference",
+      "region": "North America",
+      "online": false,
+      "description": "BuiltWorlds' largest event, on construction technology and jobsite operations.",
+      "source_url": "https://builtworlds.com/event/2027-construction-tech-conference/",
+      "last_verified": "2026-12-04",
+      "status": "confirmed",
+      "airtable_id": "rec7KkNk8FMewIYvX"
     },
     {
       "id": "mhisc-summer-convention-2027",
