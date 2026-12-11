@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07",
+  "generated": "2026-12-10",
   "notes": "Researched list of offsite / industrialized construction events. Dates checked against organizer pages where available; items marked unconfirmed come from secondary listings and are imported as Pending.",
   "events": [
     {
@@ -288,8 +288,42 @@
       "region": "Europe",
       "online": false,
       "description": "Biennial world trade fair for architecture, materials and building systems; serial, modular and industrialized construction is a recurring theme.",
-      "source_url": "https://bau-muenchen.com/en/press/at-the-fair/opening-hours",
-      "last_verified": "2026-11-23",
+      "source_url": "https://bau-muenchen.com/en/trade-fair/press/press-releases/detail/bau-2027-showcases-potential-of-an-industry-on-the-move.html",
+      "last_verified": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "id": "mbi-town-hall-sacramento-2027",
+      "title": "MBI Town Hall: Sacramento",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "location": "Sacramento, CA",
+      "venue": "",
+      "organizer": "Modular Building Institute (MBI)",
+      "url": "https://members.modular.org/events-calendar",
+      "type": "Policy",
+      "region": "North America",
+      "online": false,
+      "description": "A morning town hall on modular construction in California, covering state legislation, industry research and networking.",
+      "source_url": "https://members.modular.org/events-calendar",
+      "last_verified": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "id": "icc-is-osmc-meeting-2027-01",
+      "title": "ICC Offsite and Modular Construction Consensus Committee (IS-OSMC) Meeting",
+      "start": "2027-01-14",
+      "end": "2027-01-14",
+      "location": "Online",
+      "venue": "",
+      "organizer": "International Code Council (ICC)",
+      "url": "https://www.iccsafe.org/committees/is-osmc/",
+      "type": "Standards",
+      "region": "North America",
+      "online": true,
+      "description": "Public meeting of the ICC committee responsible for the ICC 1200 and 1205 offsite construction standards, continuing work on public review comments for their second editions.",
+      "source_url": "https://www.iccsafe.org/committees/is-osmc/",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -305,9 +339,9 @@
       "region": "North America",
       "online": false,
       "description": "The manufactured housing industry's long-running January trade show, with model homes on display and an education program. Industry attendees only.",
-      "source_url": "https://cantonfair.net/event/11253-louisville-manufactured-housing-show",
-      "last_verified": "2026-12-03",
-      "status": "unconfirmed"
+      "source_url": "https://www.prnewswire.com/news-releases/louisville-manufactured-housing-show-announces-show-dates-january-20---22-2027-302878772.html",
+      "last_verified": "2026-12-10",
+      "status": "confirmed"
     },
     {
       "id": "nahb-student-competition-2027",
@@ -323,7 +357,7 @@
       "online": false,
       "description": "Student teams present residential construction management and design proposals to industry judges, held alongside IBS 2027.",
       "source_url": "https://www.nahb.org/why-nahb/types-of-membership/student-chapter-membership/Student-Competition/NAHB-Student-Competition-Secondary-Programs",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -340,7 +374,7 @@
       "online": false,
       "description": "Annual convention of the precast concrete industry, with technical committee meetings and education, co-located with NPCA's The Precast Show exhibit floor.",
       "source_url": "https://www.pci.org/PCI/PCI/News-Events/Event_Display.aspx?EventKey=27CONV",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -375,7 +409,7 @@
       "online": false,
       "description": "An afternoon introduction to industrialized construction held the day before the Industrialized Construction Forum.",
       "source_url": "https://cife.stanford.edu/events/conference-symposium/industrialized-construction-forum-2027",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -386,30 +420,30 @@
       "location": "Stanford, CA",
       "venue": "Simonyi Conference Center, CoDa, Stanford University",
       "organizer": "Stanford Center for Integrated Facility Engineering (CIFE)",
-      "url": "https://events.stanford.edu/event/ICF-2027",
+      "url": "https://cife.stanford.edu/events/conference-symposium/industrialized-construction-forum-2027",
       "type": "Conference",
       "region": "North America",
       "online": false,
       "description": "Annual one-day forum on industrialized construction, with speaker sessions, a keynote and networking. In person and online.",
-      "source_url": "https://events.stanford.edu/event/ICF-2027",
-      "last_verified": "2026-11-26",
+      "source_url": "https://cife.stanford.edu/events/conference-symposium/industrialized-construction-forum-2027",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
       "id": "forum-bois-construction-2027",
-      "title": "17th Forum Bois Construction (FBC 2027)",
+      "title": "16th Forum Bois Construction (FBC 2027)",
       "start": "2027-02-10",
       "end": "2027-02-12",
       "location": "Paris, France",
       "venue": "Grand Palais",
       "organizer": "Forum Holzbau",
-      "url": "https://forum-holzbau.com/de/veranstaltungen",
+      "url": "https://www.forum-boisconstruction.com/",
       "type": "Conference",
       "region": "Europe",
       "online": false,
       "description": "France's annual congress on timber and industrialized wood construction, covering design, engineering and prefabricated building systems.",
-      "source_url": "https://forum-holzbau.com/de/veranstaltungen",
-      "last_verified": "2026-11-23",
+      "source_url": "https://www.forum-boisconstruction.com/",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -453,16 +487,16 @@
       "title": "Advancing Prefabrication 2027",
       "start": "2027-02-23",
       "end": "2027-02-25",
-      "location": "Phoenix, AZ",
-      "venue": "",
+      "location": "Glendale, AZ",
+      "venue": "Renaissance Phoenix Glendale Hotel & Conference Center",
       "organizer": "Advancing Construction",
-      "url": "",
+      "url": "https://advancing-prefabrication.com/",
       "type": "Conference",
       "region": "North America",
       "online": false,
       "description": "Annual meeting of owners, contractors, trade partners and manufacturers on adopting prefabrication and offsite delivery, now in its eleventh year.",
-      "source_url": "",
-      "last_verified": "2026-11-25",
+      "source_url": "https://advancing-prefabrication.com/venue-accommodation/",
+      "last_verified": "2026-12-10",
       "status": "confirmed",
       "airtable_id": "recqZoZWA9z7sUUkC"
     },
@@ -497,9 +531,9 @@
       "region": "Asia-Pacific",
       "online": false,
       "description": "A two-day Australian conference on modern methods of construction, covering prefabrication, modular and other offsite approaches to building delivery.",
-      "source_url": "https://prefabnews.com.au/prefab-news-event-partner-modern-methods-of-construction-brisbane-2027-2/",
-      "last_verified": "2026-12-03",
-      "status": "unconfirmed"
+      "source_url": "https://www.trueventus.com/6th-mmc-brisbane/",
+      "last_verified": "2026-12-10",
+      "status": "confirmed"
     },
     {
       "id": "acce-construction-industry-forum-2027",
@@ -551,7 +585,7 @@
       "online": false,
       "description": "Trade fair near Warsaw focused on modular and prefabricated building, covering modular and timber-frame homes and factory production equipment.",
       "source_url": "https://warsawexpo.eu/en/fair-calendar/modular-prefab-expo/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -586,7 +620,7 @@
       "online": false,
       "description": "The largest gathering of the mass timber supply chain — building tours, technical sessions and an expo covering CLT, glulam and prefabricated timber systems.",
       "source_url": "https://masstimberconference.com/portland-event/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -597,13 +631,13 @@
       "location": "Madrid, Spain",
       "venue": "IFEMA Madrid",
       "organizer": "REBUILD",
-      "url": "https://www.rebuildexpo.com/",
+      "url": "https://www.rebuildexpo.com/en/rebuild-2027/",
       "type": "Trade Show",
       "region": "Europe",
       "online": false,
       "description": "Spanish building-innovation exhibition and congress with a dedicated programme on offsite and industrialized construction.",
-      "source_url": "https://www.rebuildexpo.com/",
-      "last_verified": "2026-11-23",
+      "source_url": "https://www.rebuildexpo.com/en/rebuild-2027/",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -611,16 +645,16 @@
       "title": "California Manufactured Housing Institute Convention 2027",
       "start": "2027-03-17",
       "end": "2027-03-18",
-      "location": "California",
-      "venue": "",
+      "location": "Palm Desert, CA",
+      "venue": "Hotel Paseo, Autograph Collection",
       "organizer": "California Manufactured Housing Institute",
-      "url": "",
+      "url": "https://cmhi.org/save-the-date-2027-cmhi-annual-convention/",
       "type": "Conference",
       "region": "North America",
       "online": false,
       "description": "Annual convention of California's manufactured housing industry association.",
-      "source_url": "https://www.manufacturedhousing.org/events/list",
-      "last_verified": "2026-11-26",
+      "source_url": "https://cmhi.org/save-the-date-2027-cmhi-annual-convention/",
+      "last_verified": "2026-12-10",
       "status": "confirmed"
     },
     {
@@ -945,14 +979,14 @@
       "location": "Alexandria, VA",
       "venue": "Virginia Tech Academic Building One",
       "organizer": "ADL Ventures",
-      "url": "",
+      "url": "https://icsummit.substack.com/p/save-the-date-the-ic-summit-returns",
       "type": "Summit",
       "region": "North America",
       "online": false,
       "description": "Two-day summit on scaling industrialized construction that brings together owners, manufacturers, designers and contractors. Follows the Industrialized Housing Summit series.",
-      "source_url": "",
-      "last_verified": "2026-12-03",
-      "status": "unconfirmed"
+      "source_url": "https://icsummit.substack.com/p/save-the-date-the-ic-summit-returns",
+      "last_verified": "2026-12-10",
+      "status": "confirmed"
     },
     {
       "id": "wcte-2027",
