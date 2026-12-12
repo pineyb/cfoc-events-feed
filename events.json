@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-10",
+  "generated": "2026-12-12",
   "notes": "Researched list of offsite / industrialized construction events. Dates checked against organizer pages where available; items marked unconfirmed come from secondary listings and are imported as Pending.",
   "events": [
     {
@@ -344,6 +344,23 @@
       "status": "confirmed"
     },
     {
+      "id": "imn-land-homebuilding-west-2027",
+      "title": "Land & Homebuilding Capital Markets West 2027",
+      "start": "2027-01-27",
+      "end": "2027-01-28",
+      "location": "Las Vegas, NV",
+      "venue": "Four Seasons Hotel Las Vegas",
+      "organizer": "IMN (Informa Connect)",
+      "url": "https://informaconnect.com/imn-land-homebuilding-west/",
+      "type": "Conference",
+      "region": "North America",
+      "online": false,
+      "description": "Capital markets forum for homebuilders, land developers, lenders and investors on financing residential land and construction.",
+      "source_url": "https://informaconnect.com/imn-land-homebuilding-west/attendees/",
+      "last_verified": "2026-12-12",
+      "status": "confirmed"
+    },
+    {
       "id": "nahb-student-competition-2027",
       "title": "NAHB Student Competition 2027",
       "start": "2027-02-01",
@@ -605,6 +622,23 @@
       "last_verified": "2026-12-04",
       "status": "confirmed",
       "airtable_id": "recQ6dgsQp6gSIm4k"
+    },
+    {
+      "id": "imn-build-to-rent-spring-2027",
+      "title": "Build-to-Rent Spring 2027",
+      "start": "2027-03-15",
+      "end": "2027-03-16",
+      "location": "Nashville, TN",
+      "venue": "Grand Hyatt Nashville",
+      "organizer": "IMN (Informa Connect)",
+      "url": "https://informaconnect.com/imn-btr-spring/",
+      "type": "Conference",
+      "region": "North America",
+      "online": false,
+      "description": "Gathering of build-to-rent homebuilders, developers, operators and investors, covering development, construction, capital and operations.",
+      "source_url": "https://informaconnect.com/imn-btr-spring/attendees/",
+      "last_verified": "2026-12-12",
+      "status": "confirmed"
     },
     {
       "id": "international-mass-timber-conference-2027",
@@ -1004,6 +1038,23 @@
       "source_url": "https://sites.google.com/ualberta.ca/timber/news-events/wcte2027",
       "last_verified": "2026-11-17",
       "status": "confirmed"
+    },
+    {
+      "id": "imn-build-to-rent-fall-2027",
+      "title": "Build-to-Rent Fall 2027",
+      "start": "2027-09-08",
+      "end": "2027-09-10",
+      "location": "Dallas, TX",
+      "venue": "",
+      "organizer": "IMN (Informa Connect)",
+      "url": "https://informaconnect.com/imn-btr-fall/",
+      "type": "Conference",
+      "region": "North America",
+      "online": false,
+      "description": "Fall edition of IMN's build-to-rent conference, with sessions on development, construction, capital and operations. The 2026 edition included a pre-conference workshop on BTR construction innovation.",
+      "source_url": "https://www.cantonfair.net/event/63527-build-to-rent-fall-real-estate-conference",
+      "last_verified": "2026-12-12",
+      "status": "unconfirmed"
     },
     {
       "id": "georgia-mh-association-convention-2027",
