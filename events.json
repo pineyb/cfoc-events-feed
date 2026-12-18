@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-12",
+  "generated": "2026-12-17",
   "notes": "Researched list of offsite / industrialized construction events. Dates checked against organizer pages where available; items marked unconfirmed come from secondary listings and are imported as Pending.",
   "events": [
     {
@@ -289,7 +289,7 @@
       "online": false,
       "description": "Biennial world trade fair for architecture, materials and building systems; serial, modular and industrialized construction is a recurring theme.",
       "source_url": "https://bau-muenchen.com/en/trade-fair/press/press-releases/detail/bau-2027-showcases-potential-of-an-industry-on-the-move.html",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -306,7 +306,7 @@
       "online": false,
       "description": "A morning town hall on modular construction in California, covering state legislation, industry research and networking.",
       "source_url": "https://members.modular.org/events-calendar",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -323,7 +323,7 @@
       "online": true,
       "description": "Public meeting of the ICC committee responsible for the ICC 1200 and 1205 offsite construction standards, continuing work on public review comments for their second editions.",
       "source_url": "https://www.iccsafe.org/committees/is-osmc/",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -357,7 +357,7 @@
       "online": false,
       "description": "Capital markets forum for homebuilders, land developers, lenders and investors on financing residential land and construction.",
       "source_url": "https://informaconnect.com/imn-land-homebuilding-west/attendees/",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -374,7 +374,7 @@
       "online": false,
       "description": "Student teams present residential construction management and design proposals to industry judges, held alongside IBS 2027.",
       "source_url": "https://www.nahb.org/why-nahb/types-of-membership/student-chapter-membership/Student-Competition/NAHB-Student-Competition-Secondary-Programs",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -383,7 +383,7 @@
       "start": "2027-02-01",
       "end": "2027-02-05",
       "location": "Salt Lake City, UT",
-      "venue": "Salt Lake Marriott Downtown at City Creek",
+      "venue": "Salt Lake City Marriott at City Creek",
       "organizer": "Precast/Prestressed Concrete Institute (PCI)",
       "url": "https://www.pci.org/PCI/PCI/News-Events/Event_Display.aspx?EventKey=27CONV",
       "type": "Conference",
@@ -391,7 +391,7 @@
       "online": false,
       "description": "Annual convention of the precast concrete industry, with technical committee meetings and education, co-located with NPCA's The Precast Show exhibit floor.",
       "source_url": "https://www.pci.org/PCI/PCI/News-Events/Event_Display.aspx?EventKey=27CONV",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -418,7 +418,7 @@
       "start": "2027-02-02",
       "end": "2027-02-02",
       "location": "Stanford, CA",
-      "venue": "Stanford University",
+      "venue": "Y2E2 Building, Room 292AE, Stanford University",
       "organizer": "Stanford Center for Integrated Facility Engineering (CIFE)",
       "url": "https://cife.stanford.edu/events/conference-symposium/industrialized-construction-forum-2027",
       "type": "Workshop",
@@ -426,7 +426,7 @@
       "online": false,
       "description": "An afternoon introduction to industrialized construction held the day before the Industrialized Construction Forum.",
       "source_url": "https://cife.stanford.edu/events/conference-symposium/industrialized-construction-forum-2027",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -435,7 +435,7 @@
       "start": "2027-02-03",
       "end": "2027-02-03",
       "location": "Stanford, CA",
-      "venue": "Simonyi Conference Center, CoDa, Stanford University",
+      "venue": "Simonyi Conference Room, Stanford University (and online)",
       "organizer": "Stanford Center for Integrated Facility Engineering (CIFE)",
       "url": "https://cife.stanford.edu/events/conference-symposium/industrialized-construction-forum-2027",
       "type": "Conference",
@@ -443,8 +443,15 @@
       "online": false,
       "description": "Annual one-day forum on industrialized construction, with speaker sessions, a keynote and networking. In person and online.",
       "source_url": "https://cife.stanford.edu/events/conference-symposium/industrialized-construction-forum-2027",
-      "last_verified": "2026-12-10",
-      "status": "confirmed"
+      "last_verified": "2026-12-17",
+      "status": "confirmed",
+      "cfoc_people": [
+        {
+          "name": "Chris Neufeld",
+          "group": "Senior Research Fellow",
+          "role": "Speaker"
+        }
+      ]
     },
     {
       "id": "forum-bois-construction-2027",
@@ -460,7 +467,7 @@
       "online": false,
       "description": "France's annual congress on timber and industrialized wood construction, covering design, engineering and prefabricated building systems.",
       "source_url": "https://www.forum-boisconstruction.com/",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -513,7 +520,7 @@
       "online": false,
       "description": "Annual meeting of owners, contractors, trade partners and manufacturers on adopting prefabrication and offsite delivery, now in its eleventh year.",
       "source_url": "https://advancing-prefabrication.com/venue-accommodation/",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed",
       "airtable_id": "recqZoZWA9z7sUUkC"
     },
@@ -549,7 +556,7 @@
       "online": false,
       "description": "A two-day Australian conference on modern methods of construction, covering prefabrication, modular and other offsite approaches to building delivery.",
       "source_url": "https://www.trueventus.com/6th-mmc-brisbane/",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -602,7 +609,24 @@
       "online": false,
       "description": "Trade fair near Warsaw focused on modular and prefabricated building, covering modular and timber-frame homes and factory production equipment.",
       "source_url": "https://warsawexpo.eu/en/fair-calendar/modular-prefab-expo/",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
+      "status": "confirmed"
+    },
+    {
+      "id": "ic-europe-offsite-forum-2027",
+      "title": "European Forum for Offsite and Industrialised Construction 2027",
+      "start": "2027-03-02",
+      "end": "2027-03-02",
+      "location": "Brussels, Belgium",
+      "venue": "EMBUILD, Avenue des Arts 20",
+      "organizer": "IC-Europe (European Association for Industrialised Construction)",
+      "url": "https://www.ic-europe.org/forum/",
+      "type": "Policy",
+      "region": "Europe",
+      "online": false,
+      "description": "A one-day European forum where industry, public clients and policymakers discuss the policy agenda for offsite and industrialised construction in the EU.",
+      "source_url": "https://www.ic-europe.org/forum/",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -637,7 +661,7 @@
       "online": false,
       "description": "Gathering of build-to-rent homebuilders, developers, operators and investors, covering development, construction, capital and operations.",
       "source_url": "https://informaconnect.com/imn-btr-spring/attendees/",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -654,7 +678,7 @@
       "online": false,
       "description": "The largest gathering of the mass timber supply chain — building tours, technical sessions and an expo covering CLT, glulam and prefabricated timber systems.",
       "source_url": "https://masstimberconference.com/portland-event/",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -671,7 +695,7 @@
       "online": false,
       "description": "Spanish building-innovation exhibition and congress with a dedicated programme on offsite and industrialized construction.",
       "source_url": "https://www.rebuildexpo.com/en/rebuild-2027/",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -741,7 +765,7 @@
       "online": false,
       "description": "The manufactured housing industry's main annual meeting, with education on factory-built home design, production, finance and policy, plus an exhibit floor.",
       "source_url": "https://www.manufacturedhousing.org/event/2027-mhi-congress-expo/",
-      "last_verified": "2026-11-17",
+      "last_verified": "2026-12-17",
       "status": "confirmed"
     },
     {
@@ -1091,6 +1115,40 @@
       "status": "confirmed"
     },
     {
+      "id": "explore-offsite-housing-2027",
+      "title": "Explore Offsite Housing 2027",
+      "start": "2027-09-15",
+      "end": "2027-09-15",
+      "location": "Solihull, United Kingdom",
+      "venue": "National Conference Centre",
+      "organizer": "Radar Communications (Offsite Hub)",
+      "url": "https://www.offsitehub.co.uk/explore-offsite-conference/",
+      "type": "Conference",
+      "region": "Europe",
+      "online": false,
+      "description": "UK conference on offsite manufacturing and modern methods of construction in housing delivery, held near Birmingham.",
+      "source_url": "https://www.offsitehub.co.uk/explore-offsite-conference/",
+      "last_verified": "2026-12-17",
+      "status": "confirmed"
+    },
+    {
+      "id": "offsite-awards-2027",
+      "title": "Offsite Awards 2027",
+      "start": "2027-09-15",
+      "end": "2027-09-15",
+      "location": "Solihull, United Kingdom",
+      "venue": "National Conference Centre",
+      "organizer": "Radar Communications (Offsite Magazine)",
+      "url": "https://enter.offsiteawards.co.uk/",
+      "type": "Competition",
+      "region": "Europe",
+      "online": false,
+      "description": "Annual UK awards recognizing offsite construction projects, manufacturers and practitioners, held the same day as Explore Offsite Housing.",
+      "source_url": "https://enter.offsiteawards.co.uk/book/",
+      "last_verified": "2026-12-17",
+      "status": "confirmed"
+    },
+    {
       "id": "pci-committee-days-2027",
       "title": "PCI Committee Days Conference 2027",
       "start": "2027-09-21",
@@ -1175,6 +1233,23 @@
       "last_verified": "2026-11-13",
       "status": "confirmed",
       "airtable_id": "rec5l4Pg1RHIOtT8P"
+    },
+    {
+      "id": "mhi-ncc-fall-leadership-forum-2027",
+      "title": "MHI National Communities Council Fall Leadership Forum 2027",
+      "start": "2027-11-17",
+      "end": "2027-11-19",
+      "location": "Chicago, IL",
+      "venue": "",
+      "organizer": "Manufactured Housing Institute",
+      "url": "https://www.manufacturedhousing.org/events-landing/national-communities-council-fall-leadership-forum/",
+      "type": "Conference",
+      "region": "North America",
+      "online": false,
+      "description": "Annual meeting of manufactured housing community owners and operators, manufacturers, lenders and service providers.",
+      "source_url": "https://www.manufacturedhousing.org/events-landing",
+      "last_verified": "2026-12-17",
+      "status": "confirmed"
     },
     {
       "id": "internationales-holzbau-forum-2027",
